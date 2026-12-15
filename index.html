@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Política de seguridad de contenido: solo se cargan recursos propios del sitio, sin scripts ni estilos en línea. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Elvin Sánchez · Desarrollo, IA e IoT</title>
+  <meta name="description" content="Portafolio de Elvin Saúl Sánchez Bórquez, estudiante de Ingeniería en Ciberseguridad y Redes Inteligentes. Tecnologías y proyectos de inteligencia artificial, IoT y desarrollo web y móvil.">
+  <meta name="author" content="Elvin Saúl Sánchez Bórquez">
+  <meta property="og:title" content="Elvin Sánchez · Desarrollo, IA e IoT">
+  <meta property="og:description" content="Tecnologías que domino y proyectos que he desarrollado: GeoLatido, Vino Monitor, CasaIoT, Meal Planner y más.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b1016">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/theme-init.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Inicio">
+        <span class="brand-prompt">&gt;_</span><span class="brand-name">elvin</span><span class="brand-dot">.sanchez</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#tecnologias">Tecnologías</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#trayectoria">Trayectoria</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li>
+          <button class="theme-toggle" type="button" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema">
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1.5 12h3M19.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ INICIO ============ -->
+    <section class="hero" id="inicio">
+      <canvas class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-inner">
+        <p class="eyebrow mono"><span class="status-dot" aria-hidden="true"></span>Disponible para oportunidades · Chihuahua, México</p>
+        <h1 class="hero-title">Elvin Saúl<br><span class="accent">Sánchez Bórquez</span></h1>
+        <p class="hero-role mono" aria-live="polite">
+          <span class="muted">$</span> especialidad --area <span class="typed" data-typed></span><span class="caret" aria-hidden="true"></span>
+        </p>
+        <p class="hero-lead">Estudiante de Ingeniería en Ciberseguridad y Redes Inteligentes. Desarrollo soluciones con inteligencia artificial, IoT y tecnologías web y móviles.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn-ghost" href="#tecnologias">Tecnologías</a>
+          <a class="btn btn-ghost" href="#" data-cv hidden download>Descargar CV</a>
+        </div>
+        <ul class="hero-stack" data-hero-stack aria-label="Algunas tecnologías que utilizo"></ul>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <section class="section" id="sobre-mi">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-kicker mono">01 · sobre mí</p>
+          <h2>Sobre mí</h2>
+        </header>
+        <div class="about-grid">
+          <div class="about-photo reveal">
+            <div class="photo-frame" data-photo>
+              <span class="photo-initials" aria-hidden="true">ES</span>
+            </div>
+          </div>
+          <div class="about-text reveal">
+            <p class="lead" data-summary></p>
+            <dl class="facts">
+              <div><dt>Edad</dt><dd data-age></dd></div>
+              <div><dt>Ubicación</dt><dd data-location></dd></div>
+              <div><dt>Disponibilidad</dt><dd data-availability></dd></div>
+              <div><dt>Idiomas</dt><dd data-languages></dd></div>
+            </dl>
+            <ul class="stats" aria-label="Datos destacados">
+              <li><strong data-count-tech>0</strong><span>tecnologías en mi stack</span></li>
+              <li><strong data-count-projects>0</strong><span>proyectos desarrollados</span></li>
+              <li><strong data-count="48">0</strong><span>horas de hackatón NASA</span></li>
+              <li><strong data-count="3">0</strong><span>formaciones académicas</span></li>
+            </ul>
+            <div class="soft">
+              <p class="soft-title">Habilidades blandas</p>
+              <ul class="tags" data-soft></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TECNOLOGÍAS ============ -->
+    <section class="section section-alt" id="tecnologias">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-kicker mono">02 · stack</p>
+          <h2>Tecnologías</h2>
+          <p class="section-intro">Lenguajes, frameworks, bases de datos y herramientas con las que trabajo. Filtra por área o busca una tecnología; cuando aparece un proyecto relacionado, puedes abrirlo directamente.</p>
+        </header>
+        <div class="tech-toolbar">
+          <div class="filters" role="group" aria-label="Filtrar tecnologías por área" data-tech-filters></div>
+          <div class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+            <input type="search" placeholder="Buscar tecnología…" aria-label="Buscar tecnología" data-tech-search autocomplete="off" spellcheck="false">
+          </div>
+        </div>
+        <p class="tech-count mono muted" data-tech-count aria-live="polite"></p>
+        <div class="tech-grid" data-tech-grid></div>
+        <p class="tech-empty muted" data-tech-empty hidden>No encontré esa tecnología. Prueba con otra búsqueda.</p>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS ============ -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-kicker mono">03 · proyectos</p>
+          <h2>Proyectos</h2>
+          <p class="section-intro">Soluciones que he desarrollado de forma personal y en equipo. Filtra por área y abre cualquier proyecto para ver los detalles.</p>
+        </header>
+        <div class="filters" role="group" aria-label="Filtrar proyectos" data-project-filters>
+          <button type="button" class="chip-btn" data-filter="all" aria-pressed="true">Todos</button>
+          <button type="button" class="chip-btn" data-filter="ia" aria-pressed="false">Inteligencia artificial</button>
+          <button type="button" class="chip-btn" data-filter="iot" aria-pressed="false">IoT</button>
+          <button type="button" class="chip-btn" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" class="chip-btn" data-filter="movil" aria-pressed="false">Móvil</button>
+          <button type="button" class="chip-btn" data-filter="seguridad" aria-pressed="false">Seguridad</button>
+        </div>
+        <div class="projects-grid" data-projects></div>
+      </div>
+    </section>
+
+    <!-- ============ TRAYECTORIA ============ -->
+    <section class="section section-alt" id="trayectoria">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-kicker mono">04 · trayectoria</p>
+          <h2>Trayectoria</h2>
+        </header>
+        <div class="seg" role="tablist" aria-label="Tipo de trayectoria">
+          <button role="tab" id="tab-exp" aria-controls="panel-timeline" aria-selected="true" data-timeline="experience">Experiencia</button>
+          <button role="tab" id="tab-edu" aria-controls="panel-timeline" aria-selected="false" data-timeline="education" tabindex="-1">Formación académica</button>
+        </div>
+        <ol class="timeline" id="panel-timeline" role="tabpanel" aria-labelledby="tab-exp" data-timeline-list></ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section" id="contacto">
+      <div class="container contact-grid">
+        <div>
+          <header class="section-head">
+            <p class="section-kicker mono">05 · contacto</p>
+            <h2>Hablemos</h2>
+            <p class="section-intro">Estoy abierto a prácticas, empleo y colaboraciones en desarrollo de software, inteligencia artificial, IoT y ciberseguridad.</p>
+          </header>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label mono">correo</span>
+              <a data-email-link href="#"><span data-email></span></a>
+              <button type="button" class="btn btn-small btn-ghost" data-copy-email>Copiar</button>
+            </li>
+            <li>
+              <span class="contact-label mono">github</span>
+              <a data-github-link href="#" target="_blank" rel="noopener noreferrer"></a>
+            </li>
+            <li>
+              <span class="contact-label mono">ubicación</span>
+              <span data-location-full></span>
+            </li>
+          </ul>
+        </div>
+        <form class="contact-form reveal" data-contact-form novalidate>
+          <p class="muted small">Este formulario prepara un correo en tu aplicación de correo; no guarda ni envía datos a terceros.</p>
+          <label class="field-label" for="c-name">Nombre</label>
+          <input id="c-name" name="name" type="text" required maxlength="80" autocomplete="name">
+          <label class="field-label" for="c-subject">Asunto</label>
+          <input id="c-subject" name="subject" type="text" required maxlength="120" value="Oportunidad laboral">
+          <label class="field-label" for="c-msg">Mensaje</label>
+          <textarea id="c-msg" name="message" rows="5" required maxlength="1500"></textarea>
+          <p class="form-error" data-contact-error role="alert"></p>
+          <button class="btn btn-primary" type="submit">Preparar correo</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="mono small">© <span data-year></span> Elvin Saúl Sánchez Bórquez</p>
+      <p class="mono small muted">Hecho a mano con HTML, CSS y JavaScript · sin rastreadores</p>
+      <a class="mono small" href="#inicio">volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <!-- Modal de proyecto -->
+  <dialog class="modal" data-modal aria-labelledby="modal-title">
+    <div class="modal-inner">
+      <button type="button" class="modal-close" data-modal-close aria-label="Cerrar">×</button>
+      <p class="modal-badge mono" data-modal-badge></p>
+      <h3 id="modal-title" data-modal-title></h3>
+      <p class="modal-role" data-modal-role></p>
+      <p data-modal-desc></p>
+      <ul class="modal-highlights" data-modal-highlights></ul>
+      <div class="modal-tech" data-modal-tech></div>
+      <div class="modal-links" data-modal-links></div>
+    </div>
+  </dialog>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
