@@ -18,7 +18,7 @@ window.PORTFOLIO = {
   // Foto de perfil y CV en PDF: coloca los archivos en la carpeta assets/ y escribe aquí su nombre.
   // Ejemplo: photo: "assets/foto.jpg", cvPdf: "assets/CV_Elvin_Sanchez.pdf". Déjalos vacíos para ocultarlos.
   photo: "",
-  cvPdf: "",
+  cvPdf: "assets/CV_Elvin_Sanchez.pdf",
 
   summary:
     "Estudiante destacado de Ingeniería en Ciberseguridad y Redes Inteligentes en la Universidad Tecnológica de Parral, " +
