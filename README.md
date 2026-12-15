@@ -19,23 +19,21 @@ Sitio estático hecho con HTML, CSS y JavaScript puro, sin dependencias ni rastr
 - El contenido dinámico se genera con `textContent` (sin `innerHTML`), lo que evita XSS.
 - Sin rastreadores ni servicios de terceros.
 
-## Publicar en GitHub Pages
+## Publicación
 
-1. Crea un repositorio público llamado **`ElvinSanchezB.github.io`** (el nombre debe ser exactamente tu usuario + `.github.io`).
-2. Sube el **contenido** de esta carpeta (`index.html`, `css/`, `js/`, `assets/`, `README.md`) a la raíz del repositorio:
+El sitio está publicado con GitHub Pages en **https://elvinsanchezb.github.io/PortafolioElvinSanchez/**
+(repositorio `ElvinSanchezB/PortafolioElvinSanchez`, rama `main`, carpeta raíz).
 
-   ```powershell
-   cd C:\CV\portafolio
-   git init
-   git add .
-   git commit -m "Portafolio inicial"
-   git branch -M main
-   git remote add origin https://github.com/ElvinSanchezB/ElvinSanchezB.github.io.git
-   git push -u origin main
-   ```
+Para publicar cambios:
 
-3. En GitHub entra a **Settings → Pages**, elige **Deploy from a branch**, rama `main` y carpeta `/ (root)`, y guarda.
-4. En uno o dos minutos el sitio estará en **https://elvinsanchezb.github.io**.
+```powershell
+cd C:\CV\portafolio
+git add .
+git commit -m "Describe el cambio"
+git push
+```
+
+En uno o dos minutos el sitio se actualiza.
 
 ## Personalizar
 
